@@ -243,7 +243,8 @@ img {
 		top: 6px;
 		right: 6px;
 		z-index: 2;
-		width: 24px;
+		width: 34px;
+		height: 24px;
 		padding: 0;
 		border: 1.5px solid #2c7a7b;
 		border-radius: 50%;
