@@ -44,8 +44,13 @@
 	 	<span>Bé Nấm Nâu</span>
 	 </a>
 
-	  <a href="Bé Nấm Hành.html" class="muc-luc-item be-nam-item">
+	  <a href="Bé Nấm Hành.html" class="muc-luc-item be-nam-item" data-id="003">
 	 	<span class="so-thu-tu">003</span>
+	 	<button type="button" class="btn-doi-skin" aria-label="Đổi trang phục" title="Đổi trang phục">
+	 		<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+	 			<path d="M16 3l4 3-2 3-2-1v13H8V8L6 9 4 6l4-3c1 1.5 2.5 2 4 2s3-.5 4-2z"/>
+	 		</svg>
+	 	</button>
 	 	<img src="bnh.png" alt="Bé Nấm Hành" style="--size: 135px">
 	 	<span>Bé Nấm Hành</span>
 	 </a>
@@ -124,6 +129,54 @@
 			musicIcon.textContent = '🎵';
 			musicText.textContent = 'Bật nhạc';
 		}
+	});
+</script>
+
+<script>
+	const KHO_SKIN = {
+		"003": [
+			{ bac: "Default", anh: "bnh.png", size: "135px", offsetY: "0px" },
+			{ bac: "Epic", anh: "bnh-epic.png", size: "135px", offsetY: "-6px" }
+		]
+	};
+
+	let skinDaLuu = JSON.parse(localStorage.getItem("hanhTinhNam_skins")) || {};
+
+	function capNhatSkin(theBe, index) {
+		const id = theBe.dataset.id;
+		const ds = KHO_SKIN[id];
+		if (!ds || !ds[index]) return;
+
+		const skin = ds[index];
+		const img = theBe.querySelector("img");
+		const btn = theBe.querySelector(".btn-doi-skin");
+
+		img.src = skin.anh;
+		img.style.setProperty("--size", skin.size);
+		img.style.setProperty("--offset-y", skin.offsetY);
+		if (btn) btn.title = `Trang phục: ${skin.bac} (Bấm để đổi)`;
+	}
+
+	document.querySelectorAll(".be-nam-item").forEach((theBe) => {
+		const id = theBe.dataset.id;
+		const btn = theBe.querySelector(".btn-doi-skin");
+		if (!KHO_SKIN[id] || !btn) return;
+
+		if (skinDaLuu[id] !== undefined) {
+			capNhatSkin(theBe, skinDaLuu[id]);
+		}
+
+		btn.addEventListener("click", (e) => {
+			e.preventDefault();
+			e.stopPropagation();
+
+			const hienTai = skinDaLuu[id] || 0;
+			const tiepTheo = (hienTai + 1) % KHO_SKIN[id].length;
+
+			skinDaLuu[id] = tiepTheo;
+			localStorage.setItem("hanhTinhNam_skins", JSON.stringify(skinDaLuu));
+			capNhatSkin(theBe, tiepTheo);
+		});
 	});
 </script>
 </body>
