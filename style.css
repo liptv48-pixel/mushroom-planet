@@ -10,8 +10,8 @@
 	left: 0;
 	right: 0;
 	width: 100%;
-	height: 56px;
-	max-height: 56px;
+	height: 76px;
+	max-height: 76px;
 	z-index: 1000;
 	display: flex;
 	justify-content: space-between;
@@ -33,16 +33,17 @@
 }
 
 .brand-logo {
-	width: 80px;
-	height: 80px;
+	width: 65px;
+	height: 65px;
 	object-fit: cover;
 	background-color: transparent;
 	margin-right: 25px;
+	margin-top: 10px;
 }
 
 .brand-title {
 	font-size: 1.5rem;
-	font-weight: 700;
+	font-weight: 400;
 	letter-spacing: 0.3px;
 	white-space: nowrap;
 }
@@ -90,4 +91,150 @@
 	}
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+  }
+		body { 
+			margin: 0;
+			padding: 40px 16px;
+			font-family: 'Quicksand', sans-serif;
+			line-height: 1.6;
+
+			background-image: url("beslime.jfif");
+			background-size: cover;
+			background-position: center;
+			background-attachment: fixed;
+		}
+		.main-box {
+			width: 100%;
+			max-width: 1060px;
+			box-sizing: border-box;
+			margin: 0 auto;
+			background-color: #f4f5ef;
+			padding: 36px 40px;
+			border-radius: 15px;
+			text-align: center;
+		}
+
+
+		.chu-hai-mau {
+			background: linear-gradient(to bottom, #5e9ca9 0%, #5e9ca9 50%, #82c7b5 50%, #82c7b5 50%);
+			-webkit-background-clip: text;
+			background-clip: text;
+			color: transparent;
+			display: inline-block;
+		}
+
+		.muc-luc-grid {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 24px 28px;
+			margin: 20px auto 28px auto;
+			max-width: 680px;
+		}
+
+		.muc-luc-item {
+			width: 140px;
+			text-decoration:none;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			text-align: center;
+			gap: 8px;
+			transition: transform 0.2s ease;
+		}
+
+		.muc-luc-item img {
+			width: 100px;
+			height: 100px;
+			object-fit: contain;
+			display: block;
+			margin-bottom: 8px;
+		}
+
+		.muc-luc-item span {
+			font-size: 13px;
+			font-weight: 700;
+			color: #2c7a7b;
+			line-height: 1.3;
+		}
+
+		.muc-luc-item:hover {
+			transform: translateY(-20px);
+		}
+
+		.muc-luc-item:hover span {
+			text-decoration: underline;
+		}
+
+		@media (max-width: 768px) {
+		html, body {
+			max-width: 100%;
+            overflow-x: hidden;
+			background-size: 400px auto;
+			background-repeat: repeat;
+			background-attachment: scroll;
+		}
+	}
+
+	.danh-sach-grid {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 14px;
+		margin: 16px 0 24px 0;
+
+	}
+
+	.be-nam-item {
+		position: relative;
+		isolation: isolate;
+		display: inline-flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: flex-end;
+		width: 130px;
+		height: 155px;
+		margin: 4px 2px;
+		box-sizing: border-box;
+		text-decoration: none;
+		border: 2px solid #000000;
+		border-radius: 14px;
+		overflow:hidden ;
+		background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.9)), url('Banner 1.jfif');
+	    background-size: cover;
+	    background-position: center;
+	    background-repeat: no-repeat;
+	}
+
+	.muc-luc-item.be-nam-item img {
+		--size: 95px;
+		width: var(--w, var(--size));
+		height: var(--h, var(--size));
+		max-width: none;
+		max-height:none;
+		object-fit: contain;
+		transform: translate(var(--offset-x), var(--offset-y));
+	}
+
+	.be-nam-item .so-thu-tu {
+		position: absolute;
+		top: 6px;
+		left: 6px;
+		font-size: 11px;
+		font-weight: bold;
+		color: #1f3b2c;
+		background: rgba(255, 255, 255, 0.7);
+		padding: 1px 1px;
+		border-radius: 8px;
+		z-index: 2;
+	}
+
+	.be-nam-item > img,
+	.be-nam-item > span:not(.so-thu-tu) {
+		position: relative;
+		z-index: 1;
+	}
 

@@ -2,10 +2,131 @@
 <html>
 <head>
 	<title>Danh Sách Bé Nấm</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/webp" href="Favicon.webp">
+	<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
 </head>
 <body>
-	 <h1>Danh Sách Bé Nấm</h1>
-	 <p>Bé Nấm là tên gọi của một chủng tộc Nấm sống đông đảo trên Hành Tinh Nấm, đa số các Bé Nấm đều có thân hình mủm mỉm, nhỏ bé và có hình dạng của một cây nấm. Cho tới giờ, các Bé Nấm đã sinh sống trải rộng trên khắp lục địa của Hành Tinh Nấm và cùng sinh sống chung với các sinh vật ma thuật giúp hệ sinh thái trở nên đa dạng hơn bao giờ hết. Hiện tại đang có: 0 Bé Nấm.</p>
 
+	<header class="top-bar">
+  	<a href="Index.html" class="brand">
+  		<img src="logo.png" alt="Logo Hành Tinh Nấm" class="brand-logo">
+  		<span class="brand-title">Hành Tinh Nấm</span>
+  	</a>
+
+  	<div class="top-actions">
+  		<button id="music-toggle" class="music-btn" aria-label="Bật/tắt">
+  			<span id="music-icon">🎵</span>
+  			<span id="music-text">Bật nhạc</span>
+  		</button>
+
+  		<audio id="bg-music" loop>
+  			<source src="yayoi.mp3" type="audio/mpeg">
+  			</audio>
+  		</div>
+  	</header>
+<div class="main-box">
+	 <h1 class="chu-hai-mau">Danh Sách Bé Nấm</h1>
+	 <p>Bé Nấm là tên gọi của một chủng tộc Nấm sống đông đảo trên Hành Tinh Nấm, đa số các Bé Nấm đều có thân hình mủm mỉm, nhỏ bé và có hình dạng của một cây nấm. Cho tới giờ, các Bé Nấm đã sinh sống trải rộng trên khắp lục địa của Hành Tinh Nấm và cùng sinh sống chung với các sinh vật ma thuật giúp hệ sinh thái trở nên đa dạng hơn bao giờ hết. Hiện tại đang có: 12 Bé Nấm.</p>
+	 
+	 <hr>
+
+	 <div class="danh-sach-grid">
+	 <a href="Bé Nấm Đỏ.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">001</span>
+	 	<img src="bnđ.png" alt="Bé Nấm Đỏ" style="--size: 105px;">
+	 	<span>Bé Nấm Đỏ</span>
+	 </a>
+
+	 	 	 <a href="Bé Nấm Nâu.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">002</span>
+	 	<img src="bnn.png" alt="Bé Nấm Nâu" style="--size: 105px">
+	 	<span>Bé Nấm Nâu</span>
+	 </a>
+
+	  <a href="Bé Nấm Hành.html" class="muc-luc-item be-nam-item">
+	  	bg-box: #ffdee2;">
+	 	<span class="so-thu-tu">003</span>
+	 	<img src="bnh.png" alt="Bé Nấm Hành" style="--size: 135px">
+	 	<span>Bé Nấm Hành</span>
+	 </a>
+
+	  <a href="Bé Nấm Đại Dương.html" class="muc-luc-item be-nam-item">
+	  	bg-box: #ffdee2;">
+	 	<span class="so-thu-tu">004</span>
+	 	<img src="bndd.png" alt="Bé Nấm Đại Dương" style="--size: 145px; --offset-y: 15px; --offset-x: 10px">
+	 	<span>Bé Nấm Đại Dương</span>
+	 </a>
+
+	 	 	 <a href="Bé Nấm Vàng.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">005</span>
+	 	<img src="bnv.png" alt="Bé Nấm Vàng" style="--size: 95px;">
+	 	<span>Bé Nấm Vàng</span>
+	 </a>
+
+	  <a href="Bé Nấm Thảo Mộc.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">006</span>
+	 	<img src="bntm.png" alt="Bé Nấm Thảo Mộc" style="--size: 155px; transform: translateY(25px) translateX(10px);">
+	 	<span>Bé Nấm Thảo Mộc</span>
+	 </a>
+
+	  	 <a href="Bé Nấm Gió.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">007</span>
+	 	<img src="bng.png" alt="Bé Nấm Gió" style="--size: 130px; transform: translateY(20px) translateX(6px);">
+	 	<span>Bé Nấm Gió</span>
+	 </a>
+
+	  	 <a href="Bé Nấm Bông.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">008</span>
+	 	<img src="bnb.png" alt="Bé Nấm Bông" style="--size: 175px; transform: translateY(20px);">
+	 	<span>Bé Nấm Bông</span>
+	 </a>
+
+	  	 <a href="Bé Nấm Thần Rừng.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">009</span>
+	 	<img src="bntr.png" alt="Bé Nấm Thần Rừng" style="--size: 135px; transform: translateY(20px) translateX(5px);">
+	 	<span>Bé Nấm Thần Rừng</span>
+	 </a>
+
+ 	 <a href="Bé Nấm Thiên Thần.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">010</span>
+	 	<img src="bntt.png" alt="Bé Nấm Thiên Thần" style="--size: 178px; transform: translateY(35px);">
+	 	<span>Bé Nấm Thiên Thần</span>
+	 </a>
+
+	  	 <a href="Bé Nấm Đen.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">011</span>
+	 	<img src="bnden.png" alt="Bé Nấm Đen" style="--size: 123px; transform: translateY(10px);">
+	 	<span>Bé Nấm Đen</span>
+	 </a>
+
+	  	 <a href="Bé Nấm Cầu Vồng.html" class="muc-luc-item be-nam-item">
+	 	<span class="so-thu-tu">012</span>
+	 	<img src="bncv.png" alt="Bé Nấm Cầu Vòng" style="--size: 165px; transform: translateX(-25px) translateY(15px);">
+	 	<span>Bé Nấm Cầu Vồng</span>
+	 </a>
+
+</div>
+
+<script>
+	const musicBtn = document.getElementById('music-toggle');
+	const musicIcon = document.getElementById('music-icon');
+	const musicText = document.getElementById('music-text');
+	const bgMusic = document.getElementById('bg-music');
+
+	musicBtn.addEventListener('click', () => {
+		if (bgMusic.paused) {
+			bgMusic.play();
+			musicBtn.classList.add('playing');
+			musicIcon.textContent = '⏸️';
+			musicText.textContent = 'Đang phát';
+		} else {
+			bgMusic.pause();
+			musicBtn.classList.remove('playing');
+			musicIcon.textContent = '🎵';
+			musicText.textContent = 'Bật nhạc';
+		}
+	});
+</script>
 </body>
 </html>
